@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img" aria-labelledby="title desc">
+  <title id="title">Lotus Studio · SEO change tracker · Sample data</title>
+  <desc id="desc">After adding a trial price to the yoga page, its Google clicks rose from 80 to 100. Clicks on the unchanged Pilates and trial pages rose from 160 to 200 in total. Both increases were 25%. Each period covers 28 days and excludes the edit on 4 February 2026.</desc>
+  <rect width="960" height="388" rx="16" fill="#fcfbf8"/>
+  <rect x="0.75" y="0.75" width="958.5" height="386.5" rx="15" fill="none" stroke="#d9ded9" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="32" y="37" fill="#197168" font-size="16" font-weight="700" text-anchor="start">LOTUS STUDIO    /    SEO CHANGE TRACKER</text>
+    <text x="928" y="37" fill="#52625f" font-size="17" font-weight="400" text-anchor="end">Sample data  ·  2026</text>
+    <text x="32" y="82" fill="#202828" font-size="34" font-weight="700" text-anchor="start">Yoga classes</text>
+    <text x="928" y="80" fill="#202828" font-size="19" font-weight="400" text-anchor="end">4 Feb    ·    Added the trial price to the yoga page</text>
+    <rect x="32" y="104" width="896" height="1" rx="0" fill="#d6deda"/>
+    <text x="32" y="142" fill="#52625f" font-size="18" font-weight="700" text-anchor="start">Google clicks</text>
+    <text x="314" y="142" fill="#52625f" font-size="18" font-weight="700" text-anchor="start">7 Jan – 3 Feb</text>
+    <text x="594" y="142" fill="#52625f" font-size="18" font-weight="700" text-anchor="start">5 Feb – 4 Mar</text>
+    <text x="928" y="142" fill="#52625f" font-size="18" font-weight="700" text-anchor="end">Change</text>
+    <text x="32" y="188" fill="#202828" font-size="21" font-weight="700" text-anchor="start">Yoga page</text>
+    <text x="32" y="213" fill="#52625f" font-size="17" font-weight="400" text-anchor="start">Edited</text>
+    <rect x="314" y="178" width="170" height="18" rx="3" fill="#e6eae6"/>
+    <rect x="314" y="178" width="68" height="18" rx="3" fill="#8c324a"/>
+    <text x="541" y="195" fill="#202828" font-size="23" font-weight="700" text-anchor="end">80</text>
+    <rect x="594" y="178" width="170" height="18" rx="3" fill="#e6eae6"/>
+    <rect x="594" y="178" width="85" height="18" rx="3" fill="#8c324a"/>
+    <text x="821" y="195" fill="#202828" font-size="23" font-weight="700" text-anchor="end">100</text>
+    <text x="928" y="196" fill="#8c324a" font-size="26" font-weight="700" text-anchor="end">+25%</text>
+    <text x="32" y="272" fill="#202828" font-size="21" font-weight="700" text-anchor="start">Comparison pages</text>
+    <text x="32" y="297" fill="#52625f" font-size="17" font-weight="400" text-anchor="start">Pilates + trial class</text>
+    <rect x="314" y="262" width="170" height="18" rx="3" fill="#e6eae6"/>
+    <rect x="314" y="262" width="136" height="18" rx="3" fill="#197168"/>
+    <text x="541" y="279" fill="#202828" font-size="23" font-weight="700" text-anchor="end">160</text>
+    <rect x="594" y="262" width="170" height="18" rx="3" fill="#e6eae6"/>
+    <rect x="594" y="262" width="170" height="18" rx="3" fill="#197168"/>
+    <text x="821" y="279" fill="#202828" font-size="23" font-weight="700" text-anchor="end">200</text>
+    <text x="928" y="280" fill="#197168" font-size="26" font-weight="700" text-anchor="end">+25%</text>
+    <rect x="32" y="323" width="896" height="1" rx="0" fill="#d6deda"/>
+    <text x="32" y="361" fill="#52625f" font-size="18" font-weight="400" text-anchor="start">28 days on each side of the edit. The comparison excludes 4 February.</text>
+  </g>
+</svg>
