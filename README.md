@@ -6,7 +6,9 @@ Google Search Console recorded **103 clicks** on the new page from 24 September 
 
 ## Did the edit help?
 
-I use [SEO page skills](https://github.com/meiliwyss/claude-seo-page-skills) to plan new pages and check that rewrites keep the answers visitors rely on. My [change tracker](https://github.com/meiliwyss/claude-seo-page-skills/tree/main/skills/seo-change-tracker) pairs each edit with Search Console data and compares traffic against pages I left alone.
+I use [SEO page skills](https://github.com/meiliwyss/claude-seo-page-skills) to plan and rewrite pages in **English and German**. I check that visitors can still find the answers they need and that both versions agree on details like prices and booking deadlines.
+
+My [change tracker](https://github.com/meiliwyss/claude-seo-page-skills/tree/main/skills/seo-change-tracker) pairs each edit with Search Console data and compares traffic against pages I left alone.
 
 ![Fictional tracker example. Yoga clicks rose from 80 to 100. Combined clicks on two unchanged pages rose from 160 to 200.](./lotus-tracker.svg)
 
