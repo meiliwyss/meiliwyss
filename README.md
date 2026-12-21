@@ -4,11 +4,11 @@ My keyword research for [KayJays](https://meiliwyss.com/en/case-studies/kayjays/
 
 Google Search Console recorded **103 clicks** on the new page from 24 September to 8 December 2026.
 
-## Did the edit help?
+## What am I testing?
 
-I use [SEO page skills](https://github.com/meiliwyss/claude-seo-page-skills) to plan and rewrite pages in **English and German**. I check that visitors can still find the answers they need and that both versions agree on details like prices and booking deadlines.
+I developed the [Four R's of AEO](https://meiliwyss.com/en/system/aeo-framework/), a checklist for getting a page's facts into AI answers intact. I'm testing whether pages that pass it gain measurable search and AI visibility, and whether that turns into bookings. No results yet: the first readout is in January 2027.
 
-My [change tracker](https://github.com/meiliwyss/claude-seo-page-skills/tree/main/skills/seo-change-tracker) pairs each edit with Search Console data and compares traffic against pages I left alone.
+My [SEO page skills](https://github.com/meiliwyss/claude-seo-page-skills) apply the checklist the same way on every page, in **English and German**. My [change tracker](https://github.com/meiliwyss/claude-seo-page-skills/tree/main/skills/seo-change-tracker) logs each edit and compares the page with pages I left alone. A second hypothesis: a site that states each fact the same way everywhere gets repeated more accurately in AI answers.
 
 ![Fictional tracker example. Yoga clicks rose from 80 to 100. Combined clicks on two unchanged pages rose from 160 to 200.](./lotus-tracker.svg)
 
